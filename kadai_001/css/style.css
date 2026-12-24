@@ -1,0 +1,172 @@
+/* フォント指定 */
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  color: #000;
+  background-color: #fff;
+}
+
+/* ヘッダー */
+
+.nav-item {
+  font-size: 34px;
+  font-weight: bold;
+  list-style: none;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  padding-right: 50px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: #000;
+  border: none;
+}
+
+#title {
+  font-size: 34px;
+  border: 2px solid #000;
+  padding: 0px 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* メイン */
+
+#main-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* セクション１ */
+
+.main-title {
+  font-size: 34px;
+  font-weight: bold;
+  text-align: center;
+  margin: 60px 0 60px 0;
+}
+
+#sub-image {
+  border-radius: 50%;
+  margin-right: 90px;
+}
+
+#name {
+  font-size: 24px;
+}
+
+.text {
+  font-size: 18px;
+}
+
+#profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* セクション2 */
+
+#gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.works-item {
+  width: 30%;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.works-text {
+  font-size: 18px;
+}
+
+/* フッター */
+
+#copyright {
+  display: flex;
+  justify-content: center;
+  font-size: 18px;
+}
+
+@media screen and (max-width: 767px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #title {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .nav-item {
+    font-size: 24px;
+    padding-right: 0;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .main-title {
+    font-size: 28px;
+    margin: 40px 0;
+  }
+
+  #profile {
+    flex-direction: column;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  #sub-image {
+    width: 180px;
+    height: 180px;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  #name {
+    font-size: 22px;
+  }
+
+  .text {
+    font-size: 16px;
+    text-align: left;
+    display: inline-block;
+  }
+
+  #gallery {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    padding: 0 20px;
+  }
+
+  .works-item {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .works-text {
+    font-size: 16px;
+  }
+
+  #copyright {
+    font-size: 14px;
+    text-align: center;
+    padding: 20px 10px;
+  }
+}
